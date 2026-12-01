@@ -11,6 +11,7 @@ def hello_world(message):
     logger.error("This is ERROR level log message")
     return f"Hello world!: {message}"
 
+
 def prime_factorize(n: int) -> list[int]:
     """Return the prime factors of n in ascending order, e.g. 12 -> [2, 2, 3]."""
     if n < 2:

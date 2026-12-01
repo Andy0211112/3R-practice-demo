@@ -12,6 +12,7 @@ def practice_demo_cli(message):
     """Example script. This function is referenced in setup.cfg"""
     click.echo(hello_world(message))
 
+
 @click.command()
 @click.argument("number", type=click.IntRange(min=2))
 def factorize_cli(number):
