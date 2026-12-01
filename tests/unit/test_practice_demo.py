@@ -2,6 +2,7 @@ import pytest
 
 from practice_demo.practice_demo import hello_world, prime_factorize
 
+
 @pytest.mark.parametrize(
     "test_input, expected",
     [
